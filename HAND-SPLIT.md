@@ -6,6 +6,7 @@ The December 2025 – October 2026 issues were first split by a script. Each one
 
 | Issue | Status |
 | --- | --- |
+| 2026-12 | To do |
 | 2026-11 | Done by hand |
 | 2026-10 | Done by hand |
 | 2026-09 | Done by hand |
